@@ -21,3 +21,10 @@ CRUD/
 Make sure MongoDB is running locally
 npm start (or npm run dev for auto-reload)
 Visit http://localhost:5000
+
+env file to add:
+# MongoDB connection string (change if needed)
+MONGO_URI = mongodb://127.0.0.1:27017/studentdb
+
+# Server port
+PORT = 5000
